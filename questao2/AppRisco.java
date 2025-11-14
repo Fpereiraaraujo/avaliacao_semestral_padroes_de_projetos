@@ -2,7 +2,7 @@ package questao2;
 
 public class AppRisco {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
 
         AvaliadorRisco avaliador = new AvaliadorRisco();
 
